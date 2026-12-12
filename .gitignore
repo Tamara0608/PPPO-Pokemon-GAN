@@ -1,0 +1,9 @@
+# Dataset (preuzima se sa Kaggle-a)
+data/
+Pokemon_GAN.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tezine modela (prevelike za GitHub)
+rezultati_dcgan/*.keras
